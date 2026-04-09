@@ -3,7 +3,7 @@ package application;
 import java.util.Locale;
 import java.util.Scanner;
 import java.util.ArrayList;
-import java.util.List;
+
 
 import entities.Book;
 
@@ -13,7 +13,7 @@ public class Program {
 		Locale.setDefault(Locale.US);
 		Scanner sc = new Scanner(System.in);
 
-		List<Book> list = new ArrayList();
+		ArrayList<Book> list = new ArrayList();
 
 		int option;
 		String title;
